@@ -1,0 +1,68 @@
+{
+ "account": "amen0033",
+ "followers": 1,
+ "profile": "https://github.com/amen0033",
+ "stars": {
+  "total": 0,
+  "own": 0,
+  "marketplace": 0,
+  "repositoryCount": 6,
+  "scope": "Public owned non-fork repositories",
+  "repositories": [
+   {
+    "name": "amen0033/amen0033",
+    "url": "https://github.com/amen0033/amen0033",
+    "stars": 0,
+    "extra": false
+   },
+   {
+    "name": "amen0033/cs50-ai-projects",
+    "url": "https://github.com/amen0033/cs50-ai-projects",
+    "stars": 0,
+    "extra": false
+   },
+   {
+    "name": "amen0033/cs50-projects",
+    "url": "https://github.com/amen0033/cs50-projects",
+    "stars": 0,
+    "extra": false
+   },
+   {
+    "name": "amen0033/clock-weather-ui",
+    "url": "https://github.com/amen0033/clock-weather-ui",
+    "stars": 0,
+    "extra": false
+   },
+   {
+    "name": "amen0033/amen-portfolio",
+    "url": "https://github.com/amen0033/amen-portfolio",
+    "stars": 0,
+    "extra": false
+   },
+   {
+    "name": "amen0033/python-system-monitor",
+    "url": "https://github.com/amen0033/python-system-monitor",
+    "stars": 0,
+    "extra": false
+   }
+  ]
+ },
+ "contributions": {
+  "from": "2026-11-27",
+  "to": "2026-11-27",
+  "year": 2026,
+  "total": 0,
+  "source": "No public GitHub events found in the retained window — calendar is empty",
+  "days": [
+   {
+    "date": "2026-11-27",
+    "count": 0,
+    "level": 0
+   }
+  ]
+ },
+ "sources": [
+  "GitHub REST API — public profile, repositories, languages, events (fetch-public)"
+ ],
+ "fetchedAt": "2026-11-27T14:45:38.226Z"
+}

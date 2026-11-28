@@ -1,0 +1,42 @@
+        If multiple actions have the same Q-value, any of those
+        options is an acceptable return value.
+        """
+        actions = Nim.available_actions(state)
+        if not actions:
+            return None
+        if epsilon and random.random() < self.epsilon:
+            return random.choice(list(actions))
+        best_action = None
+        best_value = float("-inf")
+        for action in actions:
+            q_value = self.get_q_value(state, action)
+            if q_value > best_value:
+                best_value = q_value
+    def print(self):
+        """
+        Prints a text-based representation
+        of where mines are located.
+        """
+        for i in range(self.height):
+            print("--" * self.width + "-")
+            for j in range(self.width):
+                if self.board[i][j]:
+                    print("|X", end="")
+                else:
+                    print("| ", end="")
+            print("|")
+        print("--" * self.width + "-")
+async function loadWeather(index) {
+  const city = CITIES[index];
+  const err = document.getElementById("weatherError");
+  err.hidden = true;
+  try {
+    const url =
+      `https://api.open-meteo.com/v1/forecast?latitude=${city.lat}&longitude=${city.lon}` 
+      `&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&timezone=a
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const cur = data.current;
+    const [icon, desc] = describeWeather(cur.weather_code);
+    document.getElementById("weatherIcon").textContent = icon;

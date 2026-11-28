@@ -1,0 +1,12 @@
+{
+ "from": "2026-11-27",
+ "to": "2026-11-27",
+ "fetchedAt": "2026-11-27T14:45:38.226Z",
+ "scope": "Monthly commits from public push events (REST API window)",
+ "months": [
+  {
+   "month": "2026-11",
+   "top": []
+  }
+ ]
+}
